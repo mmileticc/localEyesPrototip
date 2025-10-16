@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kako Radi - LocalEyes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-eye"></i> LocalEyes
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="tours.html">Ture</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="how-it-works.html">Kako Radi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="become-local.html">Postani Lokalac</a>
+                    </li>
+                    <li class="nav-item" id="authButtons">
+                        <a class="nav-link" href="auth.html">Prijavi se</a>
+                    </li>
+                    <li class="nav-item d-none" id="userMenu">
+                        <div class="dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                                <i class="bi bi-person-circle"></i> <span id="userEmail"></span>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="profile.html">Profil</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="#" id="logoutBtn">Odjavi se</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-header bg-primary text-white">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Kako LocalEyes Radi?</h1>
+            <p class="lead">Jednostavan proces do autentičnog iskustva</p>
+        </div>
+    </section>
+
+    <!-- Steps Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Step 1 -->
+                <div class="col-md-6">
+                    <div class="d-flex">
+                        <div class="flex-shrink-0">
+                            <div class="step-number">1</div>
+                        </div>
+                        <div class="flex-grow-1 ms-4">
+                            <h3><i class="bi bi-search me-2 text-primary"></i>Pronađi Turu</h3>
+                            <p class="text-muted">Pretraži našu kolekciju autentičnih tura koje vode pravi lokalci. Filtriraj po interesovanjima, lokaciji i ceni.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="col-md-6">
+                    <div class="d-flex">
+                        <div class="flex-shrink-0">
+                            <div class="step-number">2</div>
+                        </div>
+                        <div class="flex-grow-1 ms-4">
+                            <h3><i class="bi bi-calendar-check me-2 text-primary"></i>Rezerviši</h3>
+                            <p class="text-muted">Izaberi datum i vreme koje ti odgovaraju. Rezervacija je brza, sigurna i potvrđena trenutno.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="col-md-6">
+                    <div class="d-flex">
+                        <div class="flex-shrink-0">
+                            <div class="step-number">3</div>
+                        </div>
+                        <div class="flex-grow-1 ms-4">
+                            <h3><i class="bi bi-person-badge me-2 text-primary"></i>Upoznaj Lokalca</h3>
+                            <p class="text-muted">Upoznaj svog vodiča - osobu koja stvarno živi u gradu i poznaje njegove tajne.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="col-md-6">
+                    <div class="d-flex">
+                        <div class="flex-shrink-0">
+                            <div class="step-number">4</div>
+                        </div>
+                        <div class="flex-grow-1 ms-4">
+                            <h3><i class="bi bi-compass me-2 text-primary"></i>Istražuj</h3>
+                            <p class="text-muted">Doživljaj grad na potpuno nov način. Poseti mesta koja turisti ne znaju i čuj priče koje nisu u vodiču.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Šta Dobijate sa LocalEyes?</h2>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="text-center">
+                        <i class="bi bi-shield-check display-3 text-primary mb-3"></i>
+                        <h5>Sigurne Transakcije</h5>
+                        <p class="text-muted small">Sve uplate su zaštićene</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="text-center">
+                        <i class="bi bi-star-fill display-3 text-primary mb-3"></i>
+                        <h5>Verifikovani Vodiči</h5>
+                        <p class="text-muted small">Svi lokalci su provereni</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="text-center">
+                        <i class="bi bi-chat-dots display-3 text-primary mb-3"></i>
+                        <h5>Direktna Komunikacija</h5>
+                        <p class="text-muted small">Kontaktiraj vodiča pre ture</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="text-center">
+                        <i class="bi bi-arrow-repeat display-3 text-primary mb-3"></i>
+                        <h5>Fleksibilno Otkazivanje</h5>
+                        <p class="text-muted small">Besplatno otkazivanje 24h unapred</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="mb-4">Spreman da Istražiš?</h2>
+                    <p class="lead mb-4">Počni svoju avanturu sa LocalEyes danas</p>
+                    <div class="d-flex gap-3 justify-content-center">
+                        <a href="tours.html" class="btn btn-primary btn-lg">Pretraži Ture</a>
+                        <a href="become-local.html" class="btn btn-outline-primary btn-lg">Postani Vodič</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-auto">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5 class="fw-bold text-white">LocalEyes</h5>
+                    <p class="text-white-50">Otkrijte grad očima lokalaca</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="text-white-50 mb-0">&copy; 2025 LocalEyes. Sva prava zadržana.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postani Lokalac - LocalEyes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-eye"></i> LocalEyes
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="tours.html">Ture</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="how-it-works.html">Kako Radi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="become-local.html">Postani Lokalac</a>
+                    </li>
+                    <li class="nav-item" id="authButtons">
+                        <a class="nav-link" href="auth.html">Prijavi se</a>
+                    </li>
+                    <li class="nav-item d-none" id="userMenu">
+                        <div class="dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                                <i class="bi bi-person-circle"></i> <span id="userEmail"></span>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="profile.html">Profil</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="#" id="logoutBtn">Odjavi se</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-header bg-primary text-white">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Postani Lokalac</h1>
+            <p class="lead">Podeli svoju ljubav prema gradu sa turistima i zaradi novac</p>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row mb-5">
+            <div class="col-lg-8 mx-auto">
+                <h2 class="mb-4">Zašto Postati Lokalac?</h2>
+                <p class="lead">Ako voliš svoj grad i želiš da podeliš njegovu priču sa drugima, ovo je prilika za tebe!</p>
+            </div>
+        </div>
+
+        <!-- Benefits -->
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <i class="bi bi-cash-coin display-4 text-primary mb-3"></i>
+                        <h3 class="h5">Zarađuj Novac</h3>
+                        <p class="text-muted">Kreiraj svoje ture i zarađuj dok podeliš svoju strast prema gradu</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <i class="bi bi-clock display-4 text-primary mb-3"></i>
+                        <h3 class="h5">Fleksibilno Vreme</h3>
+                        <p class="text-muted">Sam određuješ kad i koliko često vodiš ture</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <i class="bi bi-people display-4 text-primary mb-3"></i>
+                        <h3 class="h5">Upoznaj Ljude</h3>
+                        <p class="text-muted">Povezuj se sa zanimljivim ljudima iz celog sveta</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- How It Works -->
+        <div class="row mb-5">
+            <div class="col-lg-8 mx-auto">
+                <h2 class="mb-4 text-center">Kako Početi?</h2>
+                <div class="card shadow">
+                    <div class="card-body p-4">
+                        <div class="d-flex align-items-start mb-4">
+                            <div class="badge bg-primary rounded-circle p-3 me-3">1</div>
+                            <div>
+                                <h5>Registruj Se</h5>
+                                <p class="text-muted mb-0">Kreiraj nalog i popuni svoj profil sa informacijama o sebi</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start mb-4">
+                            <div class="badge bg-primary rounded-circle p-3 me-3">2</div>
+                            <div>
+                                <h5>Kreiraj Turu</h5>
+                                <p class="text-muted mb-0">Osmisli svoju jedinstvenu turu i dodaj sve detalje</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start">
+                            <div class="badge bg-primary rounded-circle p-3 me-3">3</div>
+                            <div>
+                                <h5>Počni da Vodiš</h5>
+                                <p class="text-muted mb-0">Čekaj rezervacije i podeli svoju ljubav prema gradu!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--  -->
+    <section class="py-5 text-center">
+        <div class="container">
+            <h1 class="mb-3">Postani Lokalac</h1>
+            <p class="lead mb-4">
+            Deli svoju ljubav prema gradu sa turistima! Kreiraj jedinstvene ture, vodi ljude kroz skrivene ulice
+            i zaradi dok pokazuješ najbolje iz svog kraja.
+            </p>
+
+            <div id="localActionArea"></div>
+        </div>
+    </section>
+<!--  -->
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-auto">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5 class="fw-bold text-white">LocalEyes</h5>
+                    <p class="text-white-50">Otkrijte grad očima lokalaca</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="text-white-50 mb-0">&copy; 2025 LocalEyes. Sva prava zadržana.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script src="become-local.js"></script>
+   
+</body>
+</html>
